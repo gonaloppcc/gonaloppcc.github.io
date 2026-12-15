@@ -119,13 +119,16 @@ footer{border-top:1px solid #373b47;display:flex;justify-content:space-between;g
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{body{background:white;font-size:11pt}.wrap{width:100%}.site-header,.profile-card,.hero-actions,.hero-foot,.contact-section,.skip-link{display:none}.hero{display:block;padding-top:0}h1{font-size:40pt;letter-spacing:-2px}h1 br{display:none}h1 br:after{content:' '}.hero-intro{font-size:18pt}.hero-description{max-width:none}.section{padding:20px 0;border:0}.section-grid{display:block}.section-heading{margin-bottom:20px}h2,.section-topline h2{font-size:23pt}.section-heading h2 br{display:none}.section-heading>p:last-child,.section-topline>p{display:none}.job,.education{break-inside:avoid}.job-summary,.job-points{font-size:10pt}.toolkit-grid{grid-template-columns:repeat(3,1fr)}a{color:inherit}.eyebrow{margin-bottom:8px}.education-section{padding-bottom:0}}
 
-/* WhatsApp contact: keep the full label in the contact section. */
-.whatsapp-contact{display:flex;width:fit-content;max-width:100%;min-height:44px;align-items:center;gap:8px;margin-block:8px 14px;padding:4px 0;color:inherit;font-weight:650;text-underline-offset:.2em}
-.whatsapp-contact svg{flex:none}
-.whatsapp-float{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:5;display:grid;place-items:center;width:52px;height:52px;border:1px solid rgba(255,255,255,.48);border-radius:50%;background:#167345;color:#fff;box-shadow:0 4px 16px rgba(0,0,0,.2);text-decoration:none}
-.whatsapp-float:hover{background:#105a35;color:#fff}
+/* Project inquiries */
+.contact-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px 18px;margin:0 0 24px}
+.contact-actions .email-link{display:inline-flex;align-items:center;min-height:44px;margin:0;font-size:15px;text-underline-offset:.2em}
+.whatsapp-contact{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;max-width:100%;padding:10px 15px;border-radius:9px;background:#a9f3c7;color:#10271d;font-size:15px;font-weight:700;line-height:1.35;text-decoration:none}
+.whatsapp-contact svg,.whatsapp-float svg{width:22px;height:22px;flex:none}
+.whatsapp-contact:hover{background:#c9fadd;color:#10271d}
+.whatsapp-float{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:5;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:48px;padding:0 15px;border:1px solid rgba(255,255,255,.55);border-radius:999px;background:#146641;color:#fff;box-shadow:0 4px 16px rgba(0,0,0,.2);font-size:14px;font-weight:700;text-decoration:none}
+.whatsapp-float:hover{background:#0d5032;color:#fff}
 .whatsapp-float:focus-visible,.whatsapp-contact:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 .whatsapp-float:focus-visible{outline-color:#fff;box-shadow:0 0 0 6px #19314d}
-.contact-section footer{padding-right:clamp(54px,8vw,72px)}
-@media(max-width:430px){.whatsapp-float{width:48px;height:48px}}
+.contact-section footer{padding-right:128px}
+@media(max-width:600px){.whatsapp-float{width:48px;height:48px;padding:0}.whatsapp-float-label{display:none}.contact-section footer{padding-right:58px}}
 @media print{.whatsapp-float,.whatsapp-contact{display:none}}
